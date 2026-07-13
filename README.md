@@ -42,37 +42,3 @@ $env:Path = [System.Environment]::GetEnvironmentVariable("Path", "User") + ";" +
    flutter build apk
    ```
 
----
-
-## 3-Minute Hackathon Demo Script
-
-Follow these steps to demonstrate the full offline capabilities of Rahbar:
-
-1. **Step 1: Go Offline (Airplane Mode)**
-   - Open Rahbar. Toggle the offline network switch or disconnect your internet.
-   - Observe the prominent top banner showing: `Offline — showing cached data from [timestamp]`.
-
-2. **Step 2: On-Device Diagnosis & Pesticide Check**
-   - Tap **Agent** tab.
-   - Tap **Diagnose** chip. Pick an image (or tap simulated camera). Receive an instant diagnosis (e.g. *Apple Scab - 88% confidence*) and treatment advice.
-   - Tap **Verify Pesticide** chip. Scan/input a registered name (e.g., `Captan 50 WP` -> approved) and then a fake name (e.g., `Fake Spray` -> warning: unregistered).
-
-3. **Step 3: Log Harvest Inventory**
-   - Navigate to the **Ledger** tab.
-   - Tap **Inventory** sub-tab.
-   - Tap the **+ Add** button. Create a new harvest: `40 boxes` of `Apple`. Save.
-
-4. **Step 4: Smart Supply-Chain Recommendation**
-   - Switch to the **Storage** tab.
-   - Observe that the list ranks the cold storage facilities based on your `Apple` inventory.
-   - Inspect the store-vs-sell comparison calculator indicating the estimated cost benefit of cold-storing your 40 boxes of apples vs. selling them immediately at the Sopore mandi.
-
-5. **Step 5: Scheme Profile Check**
-   - Go to the **Schemes** tab.
-   - Tap the **Farmer Profile** settings icon. Set your category to `Marginal` and land size to `1.5 hectares`.
-   - Observe the scheme cards filter dynamically (e.g. PM-KISAN, KCC). Click **Documents Needed** to toggle checkoff items.
-
-6. **Step 6: Reconnect & Sync**
-   - Restore connectivity.
-   - Observe the top banner shift to green: `Online — synchronized just now`. The weather forecast and mandi prices refresh with the current timestamp.
->>>>>>> 66df965 (feat: complete hackathon-winning AI redesign with custom weather/market views, settings, and Kanal/Marla support)
